@@ -1,0 +1,53 @@
+/* Ember Clash — page styles: a dark frame around the arena, readable keys. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #140b22;
+  color: #f5ead9;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1b1035;
+  border: 2px solid #57244a;
+  border-radius: 6px;
+  touch-action: none;
+}
+.controls {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.controls div { flex: 1 1 260px; }
+.controls h2 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  color: #ffd166;
+  letter-spacing: 0.04em;
+}
+.controls p { margin: 0; font-size: 14px; line-height: 1.7; }
+kbd {
+  background: #2a1638;
+  border: 1px solid #6b3a6e;
+  border-bottom-width: 3px;
+  border-radius: 4px;
+  padding: 1px 7px;
+  font-family: inherit;
+  font-size: 13px;
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
